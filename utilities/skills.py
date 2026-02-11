@@ -35,7 +35,7 @@ def scan_skills() -> None:
                 print(f"Error loading skill: {e}")
                 pass
     print(f"Loaded {len(SKILL_REGISTRY)} skills")
-    print(SKILL_REGISTRY)
+    return SKILL_REGISTRY
 
 
 def detect_skill_in_text(text: str) -> str | None:

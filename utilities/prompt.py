@@ -1,5 +1,5 @@
-from utilities.skills import SKILL_REGISTRY
-
+from utilities.skills import scan_skills
+SKILL_REGISTRY = scan_skills()
 
 def build_system_prompt(tools=None) -> str:
     skill_lines = "\n".join(
